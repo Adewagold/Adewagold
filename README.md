@@ -12,7 +12,7 @@ I enjoy building across the full stack, shipping fast, and solving problems that
 
 | Project | Description |
 |---------|-------------|
-| [LiteLaunch](https://litelaunch.co) | AI-powered platform that generates on-brand social media content, captions, and calendars |
+| [LiteLaunch](https://content.litelaunch.co) | AI-powered platform that generates on-brand social media content, captions, and calendars |
 | [Yappie](https://yappie.xyz) | AI-powered speaking practice for IELTS and CELPIP exams with detailed feedback |
 | [TasteCraft AI](https://tastecraftai.com) | AI recipe generator with fun facts |
 | [ChainLens](https://chainlens.lumia.org) | Blockchain explorer for tokens, NFTs, and on-chain assets on Lumia Network |
